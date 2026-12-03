@@ -92,7 +92,7 @@
 
     </div>
 
-    <h3>Available Courses</h3>
+    <h3>Available Course</h3>
 
     <ul>
         <li>B.Tech CSE</li>
