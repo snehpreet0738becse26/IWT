@@ -54,7 +54,7 @@
 
 <nav aria-label="Main Navigation">
     <a href="#home">Home</a>
-    <a href="#services">Services</a>
+    <a href="#services">Service</a>
     <a href="#contact">Contact</a>
 </nav>
 
