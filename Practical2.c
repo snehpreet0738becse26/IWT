@@ -5,9 +5,7 @@
 </head>
 <body>
 
-    <!-- Personal Profile Webpage -->
-
-    <h1>My Profile</h1>
+     <h1>My Profile</h1>
 
     <h2>Introduction</h2>
     <p>Hello! My name is Snehpreet Kaur. I am a CSE student interested in web development and cybersecurity.</p>
