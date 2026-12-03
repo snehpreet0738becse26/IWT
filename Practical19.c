@@ -38,7 +38,7 @@
 
 <div class="container mt-4">
 
-    <h1 class="text-center">Welcome Student</h1>
+    <h1 class="text-center">Welcome Students</h1>
 
     <div class="row mt-4">
 
