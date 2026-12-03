@@ -32,7 +32,7 @@
 
         Interested In:
         <input type="checkbox"> Coding
-        <input type="checkbox"> Sports
+        <input type="checkbox"> sports
         <input type="checkbox"> Music
         <br><br>
 
