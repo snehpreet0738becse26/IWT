@@ -42,8 +42,8 @@
         <br><br>
 
         Gender:
-        <input type="radio" name="gender" required> Male
-        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender" required> male
+        <input type="radio" name="gender"> female
         <br><br>
 
         Course:
