@@ -18,7 +18,7 @@
     </h1>
 
     <p class="text-center text-secondary mb-4">
-        Explore Our Academic Departments
+        Explore Our Academic Department
     </p>
 
     <div class="row g-4">
