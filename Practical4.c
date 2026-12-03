@@ -108,7 +108,7 @@
 
     <hr>
 
-    <p><b>Thank You for Visiting Our Course Portal!</b></p>
+    <p><b>Thank You for Visiting Our Course Portal</b></p>
 
     <a href="#top">Back to Top</a>
 
