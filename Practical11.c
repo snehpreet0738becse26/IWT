@@ -63,7 +63,7 @@
 
         <h1>Creative Learning Zone</h1>
         <p style="color: white;">
-            Learn New Things Every Day!
+            Learn New Thing Every Day!
         </p>
 
     </header>
