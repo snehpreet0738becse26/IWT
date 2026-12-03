@@ -12,13 +12,13 @@
             padding: 20px;
         }
 
-        /* Element Selector */
+        
         h1 {
             text-align: center;
             color: #880e4f;
         }
 
-        /* Class Selector */
+       
         .profile {
             background-color: white;
             width: 350px;
@@ -28,14 +28,14 @@
             box-shadow: 0 4px 10px #aaa;
         }
 
-        /* ID Selector */
+       
         #student-name {
             color: #d81b60;
             text-align: center;
             font-size: 25px;
         }
 
-        /* Attribute Selector */
+      
         input[type="text"] {
             border: 2px solid #ec407a;
             padding: 8px;
@@ -43,13 +43,13 @@
             border-radius: 5px;
         }
 
-        /* Combined Selector */
+       
         .profile p {
             font-size: 16px;
             line-height: 1.6;
         }
 
-        /* Class Selector */
+       
         .course {
             background-color: #f8bbd0;
             padding: 10px;
