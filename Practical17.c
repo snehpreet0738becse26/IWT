@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>CSS Animations</title>
+    <title>CSS Animation</title>
 
     <style>
         body {
