@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Favourite Products</title>
+    <title>My Favourite Product</title>
 
     <style>
         * {
