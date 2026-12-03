@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Chitkara University Student Portal</title>
+    <title>Chitkara University StudentPortal</title>
 </head>
 <body>
 
@@ -60,7 +60,7 @@
 
     <footer>
         <hr>
-        <p>© 2026 Chitkara University. All Rights Reserved.</p>
+        <p>© 2026 Chitkara University. All Right Reserved.</p>
     </footer>
 
 </body>
