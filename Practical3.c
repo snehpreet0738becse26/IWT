@@ -18,7 +18,7 @@
 <section>
     <article>
         <h2>About Department</h2>
-        <p>The Computer Science Department offers quality education in programming and technology.</p>
+        <p>The Computer Science Department offers quality education in programming.</p>
     </article>
 </section>
 
