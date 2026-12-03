@@ -49,7 +49,7 @@
         <h2>Pizza</h2>
         <p>Cheesy and delicious pizza.</p>
         <h3>₹199</h3>
-        <button>Order Now</button>
+        <button>Order now</button>
     </div>
 
     <div class="item">
